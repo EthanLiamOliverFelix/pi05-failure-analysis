@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+*.mp4
+*.npz
+*.npy
+*.jsonl
+runs.csv
+raw/
+private/
+libero_batch/
+openpi_cache/
+*.log
+*.pem
+*.key

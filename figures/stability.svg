@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 272" role="img">
+<title>Comparing per-rollout success with repeated outcomes</title>
+<rect width="940" height="272" fill="#f1f6f9" rx="16"/>
+<g font-family="Arial,sans-serif" fill="#15364c" font-size="20">
+<text x="34" y="44" font-weight="bold">5,000 rollouts</text><text x="905" y="44" text-anchor="end">4,930 successes · 70 timeouts</text>
+<rect x="34" y="60" width="870" height="17" fill="#ce631f"/><rect x="34" y="60" width="857.82" height="17" fill="#116c78"/>
+<text x="34" y="106" fill="#116c78">98.60% successful</text><text x="905" y="106" fill="#9b4514" text-anchor="end">1.40% timed out</text>
+<path d="M34 133H905" stroke="#c8d6df"/>
+<text x="34" y="172" font-weight="bold">500 task / initial-state pairs</text><text x="905" y="172" text-anchor="end">10 trials per pair</text>
+<rect x="34" y="189" width="870" height="17" fill="#ce631f"/><rect x="34" y="189" width="788.22" height="17" fill="#116c78"/>
+<text x="34" y="236" fill="#116c78">453 passed all 10 trials (90.60%)</text><text x="905" y="236" fill="#9b4514" text-anchor="end">47 mixed outcomes (9.40%)</text></g></svg>

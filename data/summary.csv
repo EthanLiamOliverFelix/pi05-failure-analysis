@@ -1,0 +1,16 @@
+metric,count
+runs,5000
+successes,4930
+timeouts,70
+groups,500
+per_group,10
+all_success,453
+mixed,47
+all_timeout,0
+t04_timeout,25
+t05_timeout,14
+t09_timeout,13
+off_center,27
+near_stall,22
+drawer,18
+bowls,14
